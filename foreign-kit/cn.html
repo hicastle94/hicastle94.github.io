@@ -37,37 +37,39 @@
       <div class="phrase">
         <dt>그 사람은 어디에 있나요?</dt>
         <dd>
-          <span lang="zh-Hans">那个人在哪里？</span>
-          <fieldset class="answer-options" aria-label="그 사람의 위치">
-            <label class="answer-option">
-              <input type="radio" name="assailant-location" value="1">
-              <span>
-                <span lang="zh-Hans">那个人在这里。</span>
-                <span class="answer-ko">여기 있어요</span>
-              </span>
-            </label>
-            <label class="answer-option">
-              <input type="radio" name="assailant-location" value="2">
-              <span>
-                <span lang="zh-Hans">那个人已经离开了。</span>
-                <span class="answer-ko">이미 떠났어요</span>
-              </span>
-            </label>
-            <label class="answer-option">
-              <input type="radio" name="assailant-location" value="3">
-              <span>
-                <span lang="zh-Hans">我不知道那个人在哪里。</span>
-                <span class="answer-ko">모르겠어요</span>
-              </span>
-            </label>
-            <label class="answer-option">
-              <input type="radio" name="assailant-location" value="4">
-              <span>
-                <span lang="zh-Hans">我可以指给您看那个人在哪里。</span>
-                <span class="answer-ko">위치를 보여줄 수 있어요</span>
-              </span>
-            </label>
-          </fieldset>
+          <details class="answer-disclosure">
+            <summary><span lang="zh-Hans">那个人在哪里？</span></summary>
+            <fieldset class="answer-options" aria-label="그 사람의 위치">
+              <label class="answer-option">
+                <input type="radio" name="assailant-location" value="1">
+                <span>
+                  <span lang="zh-Hans">那个人在这里。</span>
+                  <span class="answer-ko">여기 있어요</span>
+                </span>
+              </label>
+              <label class="answer-option">
+                <input type="radio" name="assailant-location" value="2">
+                <span>
+                  <span lang="zh-Hans">那个人已经离开了。</span>
+                  <span class="answer-ko">이미 떠났어요</span>
+                </span>
+              </label>
+              <label class="answer-option">
+                <input type="radio" name="assailant-location" value="3">
+                <span>
+                  <span lang="zh-Hans">我不知道那个人在哪里。</span>
+                  <span class="answer-ko">모르겠어요</span>
+                </span>
+              </label>
+              <label class="answer-option">
+                <input type="radio" name="assailant-location" value="4">
+                <span>
+                  <span lang="zh-Hans">我可以指给您看那个人在哪里。</span>
+                  <span class="answer-ko">위치를 보여줄 수 있어요</span>
+                </span>
+              </label>
+            </fieldset>
+          </details>
         </dd>
       </div>
       <div class="phrase">
@@ -77,49 +79,51 @@
       <div class="phrase">
         <dt>언제 맞았나요?</dt>
         <dd>
-          <span lang="zh-Hans">您是什么时候被打的？</span>
-          <div class="answer-date-time">
-            <label>
-              <span><span lang="zh-Hans">几分钟前？</span> · 몇 분 전</span>
-              <input type="number" min="0" step="1" inputmode="numeric" name="minutes-ago">
-            </label>
-          </div>
-          <fieldset class="answer-options" aria-label="폭행 시점">
-            <label class="answer-option">
-              <input type="radio" name="assault-time" value="4">
-              <span>
-                <span lang="zh-Hans">不记得了</span>
-                <span class="answer-ko">기억나지 않아요</span>
-              </span>
-            </label>
-          </fieldset>
-          <div class="answer-date-time">
-            <label>
-              <span><span lang="zh-Hans">日期</span> · 날짜</span>
-              <input type="date" lang="zh-Hans">
-            </label>
-            <label>
-              <span><span lang="zh-Hans">小时</span> · 시 (00–23)</span>
-              <select name="assault-hour" lang="zh-Hans">
-                <option value="">小时 · 시</option>
-                <option>00</option><option>01</option><option>02</option><option>03</option><option>04</option><option>05</option><option>06</option><option>07</option><option>08</option><option>09</option>
-                <option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option>
-                <option>20</option><option>21</option><option>22</option><option>23</option>
-              </select>
-            </label>
-            <label>
-              <span><span lang="zh-Hans">分钟</span> · 분 (00–59)</span>
-              <select name="assault-minute" lang="zh-Hans">
-                <option value="">分钟 · 분</option>
-                <option>00</option><option>01</option><option>02</option><option>03</option><option>04</option><option>05</option><option>06</option><option>07</option><option>08</option><option>09</option>
-                <option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option>
-                <option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option>
-                <option>30</option><option>31</option><option>32</option><option>33</option><option>34</option><option>35</option><option>36</option><option>37</option><option>38</option><option>39</option>
-                <option>40</option><option>41</option><option>42</option><option>43</option><option>44</option><option>45</option><option>46</option><option>47</option><option>48</option><option>49</option>
-                <option>50</option><option>51</option><option>52</option><option>53</option><option>54</option><option>55</option><option>56</option><option>57</option><option>58</option><option>59</option>
-              </select>
-            </label>
-          </div>
+          <details class="answer-disclosure">
+            <summary><span lang="zh-Hans">您是什么时候被打的？</span></summary>
+            <div class="answer-date-time">
+              <label>
+                <span><span lang="zh-Hans">几分钟前？</span> · 몇 분 전</span>
+                <input type="number" min="0" step="1" inputmode="numeric" name="minutes-ago">
+              </label>
+            </div>
+            <fieldset class="answer-options" aria-label="폭행 시점">
+              <label class="answer-option">
+                <input type="radio" name="assault-time" value="4">
+                <span>
+                  <span lang="zh-Hans">不记得了</span>
+                  <span class="answer-ko">기억나지 않아요</span>
+                </span>
+              </label>
+            </fieldset>
+            <div class="answer-date-time">
+              <label>
+                <span><span lang="zh-Hans">日期</span> · 날짜</span>
+                <input type="date" lang="zh-Hans">
+              </label>
+              <label>
+                <span><span lang="zh-Hans">小时</span> · 시 (00–23)</span>
+                <select name="assault-hour" lang="zh-Hans">
+                  <option value="">小时 · 시</option>
+                  <option>00</option><option>01</option><option>02</option><option>03</option><option>04</option><option>05</option><option>06</option><option>07</option><option>08</option><option>09</option>
+                  <option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option>
+                  <option>20</option><option>21</option><option>22</option><option>23</option>
+                </select>
+              </label>
+              <label>
+                <span><span lang="zh-Hans">分钟</span> · 분 (00–59)</span>
+                <select name="assault-minute" lang="zh-Hans">
+                  <option value="">分钟 · 분</option>
+                  <option>00</option><option>01</option><option>02</option><option>03</option><option>04</option><option>05</option><option>06</option><option>07</option><option>08</option><option>09</option>
+                  <option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option>
+                  <option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option>
+                  <option>30</option><option>31</option><option>32</option><option>33</option><option>34</option><option>35</option><option>36</option><option>37</option><option>38</option><option>39</option>
+                  <option>40</option><option>41</option><option>42</option><option>43</option><option>44</option><option>45</option><option>46</option><option>47</option><option>48</option><option>49</option>
+                  <option>50</option><option>51</option><option>52</option><option>53</option><option>54</option><option>55</option><option>56</option><option>57</option><option>58</option><option>59</option>
+                </select>
+              </label>
+            </div>
+          </details>
         </dd>
       </div>
       <div class="phrase">
