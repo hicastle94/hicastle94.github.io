@@ -38,8 +38,7 @@
         <dt>그 사람은 어디에 있나요?</dt>
         <dd>
           <span lang="ru">Где сейчас этот человек?</span>
-          <fieldset class="answer-options">
-            <legend><span lang="ru">Выберите один ответ.</span> <span>(답변 선택)</span></legend>
+          <fieldset class="answer-options" aria-label="그 사람의 위치">
             <label class="answer-option">
               <input type="radio" name="assailant-location" value="1">
               <span>
@@ -77,7 +76,49 @@
       </div>
       <div class="phrase">
         <dt>언제 맞았나요?</dt>
-        <dd lang="ru">Когда вас ударили?</dd>
+        <dd>
+          <span lang="ru">Когда вас ударили?</span>
+          <fieldset class="answer-options" aria-label="폭행 시점">
+            <label class="answer-option">
+              <input type="radio" name="assault-time" value="1">
+              <span>
+                <span lang="ru">Только что</span>
+                <span class="answer-ko">방금</span>
+              </span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="assault-time" value="2">
+              <span>
+                <span lang="ru">Сегодня</span>
+                <span class="answer-ko">오늘</span>
+              </span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="assault-time" value="3">
+              <span>
+                <span lang="ru">Вчера</span>
+                <span class="answer-ko">어제</span>
+              </span>
+            </label>
+            <label class="answer-option">
+              <input type="radio" name="assault-time" value="4">
+              <span>
+                <span lang="ru">Не помню</span>
+                <span class="answer-ko">기억나지 않아요</span>
+              </span>
+            </label>
+          </fieldset>
+          <div class="answer-date-time">
+            <label>
+              <span><span lang="ru">Дата</span> · 날짜</span>
+              <input type="date" lang="ru">
+            </label>
+            <label>
+              <span><span lang="ru">Время</span> · 시간</span>
+              <input type="time" lang="ru">
+            </label>
+          </div>
+        </dd>
       </div>
       <div class="phrase">
         <dt>무엇으로 어떻게 때렸나요?</dt>
