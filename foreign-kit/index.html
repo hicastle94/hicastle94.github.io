@@ -13,7 +13,7 @@
   header p { margin: .5rem 0 1.5rem; color: #465b75; }
   .countries { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
   .country { display: grid; align-content: start; gap: .15rem; min-height: 8rem; padding: 1rem; border: 2px solid #dbe5f0; border-radius: 1rem; background: white; color: inherit; text-decoration: none; }
-  .flag { font-size: 1.8rem; line-height: 1.25; }
+  .flag { display: block; width: 2rem; height: auto; margin-bottom: .25rem; border-radius: .2rem; box-shadow: 0 0 0 1px #12233d24; }
   .name { font-size: 1.2rem; font-weight: 750; }
   .local { color: #465b75; overflow-wrap: anywhere; }
   .country:hover, .country[aria-current="location"] { border-color: #2255b4; background: #f7faff; }
@@ -34,10 +34,12 @@
     <p>번역을 볼 국가를 선택하세요.</p>
   </header>
   <nav class="countries" aria-label="국가 선택">
-    <a class="country" href="#cn"><span class="flag" aria-hidden="true">🇨🇳</span><span class="name">중국</span><span class="local" lang="zh-Hans">中国</span></a>
-    <a class="country" href="#ru"><span class="flag" aria-hidden="true">🇷🇺</span><span class="name">러시아</span><span class="local" lang="ru">Россия</span></a>
-    <a class="country" href="#vn"><span class="flag" aria-hidden="true">🇻🇳</span><span class="name">베트남</span><span class="local" lang="vi">Việt Nam</span></a>
-    <a class="country" href="#tw"><span class="flag" aria-hidden="true">🇹🇼</span><span class="name">대만</span><span class="local" lang="zh-Hant">臺灣</span></a>
+    <a class="country" href="#cn"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="30" height="20" y="0" fill="#de2910"/><polygon points="5.00,2.00 5.67,4.07 7.85,4.07 6.09,5.35 6.76,7.43 5.00,6.15 3.24,7.43 3.91,5.35 2.15,4.07 4.33,4.07" fill="#ffde00"/><polygon points="9.14,2.52 9.62,1.97 9.25,1.34 9.91,1.63 10.39,1.08 10.33,1.80 11.00,2.09 10.29,2.25 10.22,2.97 9.85,2.35" fill="#ffde00"/><polygon points="11.01,4.14 11.66,3.82 11.56,3.10 12.07,3.62 12.72,3.31 12.38,3.95 12.88,4.47 12.17,4.34 11.83,4.98 11.73,4.27" fill="#ffde00"/><polygon points="11.04,6.72 11.76,6.70 11.97,6.00 12.21,6.68 12.94,6.66 12.37,7.11 12.62,7.79 12.01,7.38 11.44,7.83 11.64,7.13" fill="#ffde00"/><polygon points="9.22,8.37 9.90,8.63 10.36,8.07 10.32,8.79 11.00,9.05 10.30,9.24 10.26,9.97 9.86,9.36 9.16,9.54 9.62,8.98" fill="#ffde00"/></svg><span class="name">중국</span><span class="local" lang="zh-Hans">中国</span></a>
+    <a class="country" href="#ru"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="30" height="20" y="0" fill="#fff"/><rect width="30" height="6.666666666666667" y="6.666666666666667" fill="#0039a6"/><rect width="30" height="6.666666666666667" y="13.333333333333334" fill="#d52b1e"/></svg><span class="name">러시아</span><span class="local" lang="ru">Россия</span></a>
+    <a class="country" href="#vn"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="30" height="20" y="0" fill="#da251d"/><polygon points="15.00,4.00 16.35,8.15 20.71,8.15 17.18,10.71 18.53,14.85 15.00,12.29 11.47,14.85 12.82,10.71 9.29,8.15 13.65,8.15" fill="#ff0"/></svg><span class="name">베트남</span><span class="local" lang="vi">Việt Nam</span></a>
+    <a class="country" href="#tw"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="30" height="20" y="0" fill="#fe0000"/><rect width="15" height="10" y="0" fill="#000095"/><polygon points="7.50,1.25 8.16,2.54 9.38,1.75 9.30,3.20 10.75,3.12 9.96,4.34 11.25,5.00 9.96,5.66 10.75,6.87 9.30,6.80 9.38,8.25 8.16,7.46 7.50,8.75 6.84,7.46 5.63,8.25 5.70,6.80 4.25,6.88 5.04,5.66 3.75,5.00 5.04,4.34 4.25,3.12 5.70,3.20 5.62,1.75 6.84,2.54" fill="#fff"/><circle cx="7.5" cy="5" r="2.62" fill="#000095"/><circle cx="7.5" cy="5" r="2.4" fill="#fff"/></svg><span class="name">대만</span><span class="local" lang="zh-Hant">臺灣</span></a>
+    <a class="country" href="#th"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="30" height="20" y="0" fill="#a51931"/><rect width="30" height="13.333333333333334" y="3.3333333333333335" fill="#f4f5f8"/><rect width="30" height="6.666666666666667" y="6.666666666666667" fill="#2d2a4a"/></svg><span class="name">태국</span><span class="local" lang="th">ไทย</span></a>
+    <a class="country" href="#id"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="30" height="20" y="0" fill="#fff"/><rect width="30" height="10" y="0" fill="#ce1126"/></svg><span class="name">인도네시아</span><span class="local" lang="id">Indonesia</span></a>
   </nav>
   <section id="cn" tabindex="-1" aria-labelledby="cn-title">
     <h2 id="cn-title">중국 안내 <span lang="zh-Hans">中国</span></h2>
@@ -88,6 +90,32 @@
       <div class="phrase">
         <dt>여권 또는 외국인등록증을 제시해주세요</dt>
         <dd lang="zh-Hant">請出示您的護照或外國人登錄證。</dd>
+      </div>
+    </dl>
+  </section>
+  <section id="th" tabindex="-1" aria-labelledby="th-title">
+    <h2 id="th-title">태국 안내 <span lang="th">ไทย</span></h2>
+    <dl class="phrases">
+      <div class="phrase">
+        <dt>맞았나요?</dt>
+        <dd lang="th">คุณถูกตีหรือเปล่า?</dd>
+      </div>
+      <div class="phrase">
+        <dt>여권 또는 외국인등록증을 제시해주세요</dt>
+        <dd lang="th">กรุณาแสดงหนังสือเดินทางหรือบัตรทะเบียนคนต่างด้าว</dd>
+      </div>
+    </dl>
+  </section>
+  <section id="id" tabindex="-1" aria-labelledby="id-title">
+    <h2 id="id-title">인도네시아 안내 <span lang="id">Indonesia</span></h2>
+    <dl class="phrases">
+      <div class="phrase">
+        <dt>맞았나요?</dt>
+        <dd lang="id">Apakah Anda dipukul?</dd>
+      </div>
+      <div class="phrase">
+        <dt>여권 또는 외국인등록증을 제시해주세요</dt>
+        <dd lang="id">Mohon tunjukkan paspor atau kartu registrasi warga negara asing.</dd>
       </div>
     </dl>
   </section>
