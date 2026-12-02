@@ -31,4 +31,4 @@ a:focus-visible { outline: 3px solid #2255b4; outline-offset: 3px; }
 .answer-option .answer-ko { color: #465b75; font-size: .875rem; font-weight: 500; }
 .answer-date-time { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
 .answer-date-time label { display: grid; flex: 1 1 8rem; gap: .25rem; min-inline-size: 0; font-size: .875rem; }
-.answer-date-time input { width: 100%; min-height: 44px; padding: .5rem; border: 1px solid #c8d8eb; border-radius: .5rem; background: #fff; color: #12233d; font: inherit; }
+.answer-date-time input, .answer-date-time select { width: 100%; min-height: 44px; padding: .5rem; border: 1px solid #c8d8eb; border-radius: .5rem; background: #fff; color: #12233d; font: inherit; }
