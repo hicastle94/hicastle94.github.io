@@ -14,7 +14,10 @@ a:focus-visible { outline: 3px solid #2255b4; outline-offset: 3px; }
 .translation-header .flag { width: 2.5rem; }
 .translation-header p { margin-bottom: 0; }
 .back { display: inline-flex; align-items: center; min-height: 44px; color: #2255b4; font-weight: 650; }
-.phrase-category { margin-top: 1.75rem; }
+.category-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-top: 1rem; }
+.category-nav a { display: grid; place-items: center; min-height: 44px; padding: .5rem; border: 1px solid #c8d8eb; border-radius: .75rem; background: #fff; color: #2255b4; font-weight: 650; text-align: center; text-decoration: none; }
+.category-nav a:hover { border-color: #2255b4; background: #f7faff; }
+.phrase-category { margin-top: 1.75rem; scroll-margin-top: 1rem; }
 .phrase-category h2 { margin: 0 0 .5rem; font-size: 1.25rem; }
 .phrases { display: grid; gap: .75rem; margin: 0; }
 .phrase { padding: .875rem; border-radius: .75rem; background: #fff; }
