@@ -32,5 +32,13 @@ a:focus-visible { outline: 3px solid #2255b4; outline-offset: 3px; }
 .answer-date-time { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
 .answer-date-time label { display: grid; flex: 1 1 8rem; gap: .25rem; min-inline-size: 0; font-size: .875rem; }
 .answer-date-time input, .answer-date-time select { width: 100%; min-height: 44px; padding: .5rem; border: 1px solid #c8d8eb; border-radius: .5rem; background: #fff; color: #12233d; font: inherit; }
-.answer-disclosure summary { min-height: 44px; padding-block: .4rem; color: #2255b4; cursor: pointer; }
-.answer-disclosure summary:focus-visible { outline: 3px solid #2255b4; outline-offset: 3px; }
+.phrase-with-answers { position: relative; padding: 0; }
+.phrase-with-answers dt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.phrase-with-answers dd { margin: 0; }
+.answer-disclosure summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; box-sizing: border-box; min-height: 80px; padding: 1rem; border-radius: .75rem; color: #2255b4; list-style: none; cursor: pointer; }
+.answer-disclosure summary::-webkit-details-marker { display: none; }
+.answer-disclosure summary::after { content: ""; flex: none; width: .6rem; height: .6rem; margin-inline-end: .25rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.answer-disclosure[open] summary::after { transform: rotate(225deg); }
+.answer-disclosure summary:focus-visible { outline: 3px solid #2255b4; outline-offset: -3px; }
+.answer-question-ko { display: block; margin-bottom: .25rem; color: #465b75; font-size: .9375rem; font-weight: 500; }
+.answer-controls { padding: 0 1rem 1rem; }
