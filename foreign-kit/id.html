@@ -22,9 +22,26 @@
   <section class="phrase-category" aria-labelledby="identity">
     <h2 id="identity" tabindex="-1">신분 확인</h2>
     <dl class="phrases">
-      <div class="phrase">
+      <div class="phrase phrase-with-answers">
         <dt>이름과 생년월일을 알려주세요</dt>
-        <dd lang="id">Mohon beri tahu nama dan tanggal lahir Anda.</dd>
+        <dd>
+          <details class="answer-disclosure">
+            <summary>
+              <span>
+                <span class="answer-question-ko" aria-hidden="true">이름과 생년월일을 알려주세요</span>
+                <span lang="id">Mohon beri tahu nama dan tanggal lahir Anda.</span>
+              </span>
+            </summary>
+            <div class="answer-controls">
+              <div class="answer-date-time">
+                <label>
+                  <span><span lang="id">Tanggal lahir</span> · 생년월일</span>
+                  <input type="date" name="birth-date" lang="id" autocomplete="off">
+                </label>
+              </div>
+            </div>
+          </details>
+        </dd>
       </div>
       <div class="phrase phrase-with-answers">
         <dt>전화번호를 알려주세요</dt>
