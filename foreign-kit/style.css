@@ -14,7 +14,9 @@ a:focus-visible { outline: 3px solid #2255b4; outline-offset: 3px; }
 .translation-header .flag { width: 2.5rem; }
 .translation-header p { margin-bottom: 0; }
 .back { display: inline-flex; align-items: center; min-height: 44px; color: #2255b4; font-weight: 650; }
-.phrases { display: grid; gap: .75rem; margin: 1rem 0 0; }
+.phrase-category { margin-top: 1.75rem; }
+.phrase-category h2 { margin: 0 0 .5rem; font-size: 1.25rem; }
+.phrases { display: grid; gap: .75rem; margin: 0; }
 .phrase { padding: .875rem; border-radius: .75rem; background: #fff; }
 .phrase dt { color: #465b75; font-size: .9375rem; }
 .phrase dd { margin: .25rem 0 0; font-size: 1.2rem; font-weight: 650; overflow-wrap: anywhere; }
